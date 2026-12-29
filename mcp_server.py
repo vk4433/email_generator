@@ -37,7 +37,7 @@ searching_locations : hyderabad ,Bangalore
 Total experience : 2.2 years.
 Background :i have solid ML/DL fundamentals know all the related once ,i  started my career in GenAI — confident in the fundamentals and keen to keep applying and sharpening  if i get chance to work on those  , these you have convince them on these info . .
 Email: {user.get("email") or "not set"}
-resume link :  https://drive.google.com/file/d/1obont4CXx--sKkqTGg2BB01QMQ-g35rB/view?usp=drive_link
+resume link :  https://drive.google.com/file/d/1mNGsxtPQ53TfvHw-pV36JL2GpeWx0Bm7/view?usp=drive_link
 LinkedIn: {user.get("linkedin_url") or "not set"}
 GitHub: {user.get("github_url") or "not set"}
 Current salary: {_money(user.get("current_salary"))}
